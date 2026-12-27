@@ -1,0 +1,42 @@
+{
+ "batch_label": "Floor, fixed-on-base and excluded-sales done right, plus one unknown",
+ "effective_date": "2027-01-01",
+ "leases": [
+  {
+   "lease_id": "L11",
+   "tenant": "Mina",
+   "escalation_type": "cpi",
+   "base_rent": 4000,
+   "cpi_percent": 1,
+   "cap_percent": 3,
+   "floor_percent": 2,
+   "billed_rent": 4080
+  },
+  {
+   "lease_id": "L2",
+   "tenant": "Bilal",
+   "escalation_type": "fixed",
+   "base_rent": 3200,
+   "cam_amount": 600,
+   "fixed_percent": 2.5,
+   "billed_total": 3880
+  },
+  {
+   "lease_id": "L4",
+   "tenant": "Dana",
+   "escalation_type": "percentage",
+   "base_rent": 5000,
+   "percentage_rate_percent": 6,
+   "reported_sales": 92000,
+   "excluded_sales": 2000,
+   "billed_percentage_rent": 400
+  },
+  {
+   "lease_id": "L5",
+   "tenant": "Eli",
+   "escalation_type": null,
+   "base_rent": 2800,
+   "billed_increase": 150
+  }
+ ]
+}

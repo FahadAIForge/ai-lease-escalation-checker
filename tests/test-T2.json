@@ -1,0 +1,35 @@
+{
+ "batch_label": "Correct traps - CPI under cap, CAM at cap, sales below breakpoint",
+ "effective_date": "2027-01-01",
+ "leases": [
+  {
+   "lease_id": "L6",
+   "tenant": "Hana",
+   "escalation_type": "cpi",
+   "base_rent": 4000,
+   "cpi_percent": 2,
+   "cap_percent": 3,
+   "floor_percent": 0,
+   "billed_rent": 4080
+  },
+  {
+   "lease_id": "L7",
+   "tenant": "Ivan",
+   "escalation_type": "cam",
+   "controllable_cam_prior": 500,
+   "cam_cap_percent": 4,
+   "billed_controllable_cam": 520,
+   "noncontrollable_amount": 300
+  },
+  {
+   "lease_id": "L8",
+   "tenant": "Jia",
+   "escalation_type": "percentage",
+   "base_rent": 5000,
+   "percentage_rate_percent": 6,
+   "reported_sales": 80000,
+   "excluded_sales": 0,
+   "billed_percentage_rent": 0
+  }
+ ]
+}

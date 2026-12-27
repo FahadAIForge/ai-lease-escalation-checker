@@ -1,0 +1,33 @@
+{
+ "batch_label": "AI brief focus - CPI cap and gift-card sales, plus unknown",
+ "effective_date": "2027-01-01",
+ "leases": [
+  {
+   "lease_id": "L1",
+   "tenant": "Ayesha",
+   "escalation_type": "cpi",
+   "base_rent": 4000,
+   "cpi_percent": 3.7,
+   "cap_percent": 3,
+   "floor_percent": 0,
+   "billed_rent": 4148
+  },
+  {
+   "lease_id": "L4",
+   "tenant": "Dana",
+   "escalation_type": "percentage",
+   "base_rent": 5000,
+   "percentage_rate_percent": 6,
+   "reported_sales": 92000,
+   "excluded_sales": 2000,
+   "billed_percentage_rent": 520
+  },
+  {
+   "lease_id": "L5",
+   "tenant": "Eli",
+   "escalation_type": null,
+   "base_rent": 2800,
+   "billed_increase": 150
+  }
+ ]
+}
